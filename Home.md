@@ -1,4 +1,4 @@
-Welcome to the library-app wiki!
+Sample Angular App with Kinvey on the back-end
 
 1. Download the project
 2. Run `npm install` to install all required node modules
